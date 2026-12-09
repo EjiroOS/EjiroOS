@@ -1,6 +1,7 @@
 # MCP Registry Supply Chain Audit with OpenSSF Scorecard
 
 **Status:** Completed (snapshot taken 20 October 2026)
+
 **Presented at:** MCP Dev Summit, Nairobi, 20 November 2026: *"The MCP Server Is Code You Don't Control: Bringing Software Supply Chain Security to Agent Tools"* ([slides](../../talks/MCP%20Dev%20Summit%20Nairobi%202026%20%E2%80%93%20redesigned%20v2.pdf))
 
 ## Why this matters
